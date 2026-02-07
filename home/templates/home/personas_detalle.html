@@ -1,0 +1,28 @@
+<h1>Persona detalle</h1>
+
+   <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Ciudad</th>
+                <th>Salario</th>
+                <th>DNI</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for persona in personas %}
+            <tr>
+                <td>{{ persona.nombre }}</td>
+                <td>{{ persona.edad }}</td>
+                <td>{{ persona.ciudad }}</td>
+                <td>{{ persona.salario }}</td>
+                <td>{{ persona.dni }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+
+
+<a href="/">← Volver</a>

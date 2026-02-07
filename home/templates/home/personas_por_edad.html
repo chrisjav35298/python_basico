@@ -1,0 +1,12 @@
+<h1>Personas de {{ ciudad }}</h1>
+
+<ul>
+    {% for persona in personas %}
+        <li>{{ persona.nombre }} - {{ persona.edad }} años</li>
+    {% endfor %}
+</ul>
+
+
+
+
+<a href="/">← Volver</a>

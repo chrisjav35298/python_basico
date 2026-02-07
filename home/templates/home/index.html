@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<ul>
+    <h1>Ciudades</h1>
+        <ul>
+            {% for ciudad in ciudades %}
+                <li>
+                    <a href="{% url 'personas_ciudad' ciudad %}">{{ ciudad }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+</ul>
+
+<ul>
+    <h1>Dnis</h1>
+        <ul>
+            {% for dni in dnis %}
+                <li>
+                    <a href="{% url 'personas_detalle' dni %}">{{ dni }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+</ul>
+
+
+</body>
+</html>

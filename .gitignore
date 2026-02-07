@@ -1,0 +1,46 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Archivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+
+# Base de datos SQLite
+db.sqlite3
+
+# Archivos de migraciones compilados (opcional)
+*.log
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos estáticos recolectados
+staticfiles/
+
+# Media subido por usuarios
+media/
+
+# Archivos de coverage / testing
+.coverage
+htmlcov/
+
+# Pytest cache
+.pytest_cache/
+
+# MyPy cache
+.mypy_cache/
+
+# Archivos temporales
+*.swp
+*.swo

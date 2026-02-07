@@ -1,0 +1,15 @@
+<h1>Personas de {{ ciudad }}</h1>
+
+<ul>
+    {% for persona in personas %}
+        <li>{{ persona.nombre }} - {{ persona.edad }} años</li>
+    {% endfor %}
+</ul>
+
+<!-- salario promedio de esta ciudad -->
+
+<h3>El salario promedio de {{ciudad}} es de {{promedio}} </h3>
+
+
+
+<a href="/">← Volver</a>
